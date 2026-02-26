@@ -1,0 +1,904 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="A curated collection of neuroscience and brain-related datasets for data analysis, statistical modeling, and machine learning research in Python.">
+      
+      
+        <meta name="author" content="Renzo Caceres Rossi">
+      
+      
+      
+      
+        <link rel="next" href="examples/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="assets/logo.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.1">
+    
+    
+      
+        <title>neurodatasets</title>
+      
+    
+    
+      <link rel="stylesheet" href="assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="pink">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#neurodatasets-documentation" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="." title="neurodatasets" class="md-header__button md-logo" aria-label="neurodatasets" data-md-component="logo">
+      
+  <img src="assets/logo.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            neurodatasets
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Home
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="." title="neurodatasets" class="md-nav__button md-logo" aria-label="neurodatasets" data-md-component="logo">
+      
+  <img src="assets/logo.png" alt="logo">
+
+    </a>
+    neurodatasets
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="." class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#welcome" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Welcome
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Welcome">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#philosophy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Philosophy
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#cross-platform-ecosystem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cross-Platform Ecosystem
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#getting-started" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Getting Started
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Getting Started">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#installation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Installation
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Installation">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#from-pypi-recommended" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        From PyPI (Recommended)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#from-github-latest-development-version" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        From GitHub (Latest Development Version)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#quick-start-tutorial" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Quick Start Tutorial
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Quick Start Tutorial">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-import-the-package" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Import the Package
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-list-available-datasets" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. List Available Datasets
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-load-a-dataset" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Load a Dataset
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-describe-a-dataset" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Describe a dataset
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#basic-concepts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Basic Concepts
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Basic Concepts">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#dataset-naming-convention" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dataset Naming Convention
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#some-datasets-available-at-neurodatasets" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Some Datasets available at neurodatasets
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#data-licenses" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Data Licenses
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="examples/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Examples
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#welcome" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Welcome
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Welcome">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#philosophy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Philosophy
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#cross-platform-ecosystem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cross-Platform Ecosystem
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#getting-started" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Getting Started
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Getting Started">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#installation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Installation
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Installation">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#from-pypi-recommended" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        From PyPI (Recommended)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#from-github-latest-development-version" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        From GitHub (Latest Development Version)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#quick-start-tutorial" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Quick Start Tutorial
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Quick Start Tutorial">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-import-the-package" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Import the Package
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-list-available-datasets" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. List Available Datasets
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-load-a-dataset" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Load a Dataset
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-describe-a-dataset" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Describe a dataset
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#basic-concepts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Basic Concepts
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Basic Concepts">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#dataset-naming-convention" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dataset Naming Convention
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#some-datasets-available-at-neurodatasets" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Some Datasets available at neurodatasets
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#data-licenses" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Data Licenses
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="neurodatasets-documentation">neurodatasets Documentation</h1>
+<h2 id="welcome">Welcome</h2>
+<p>The <code>neurodatasets</code> package provides a curated collection of neuroscience and
+brain-related datasets for data analysis, statistical modeling, and machine learning
+research. It includes datasets related to <strong>biomedical voice recordings,
+MRI brain imaging, Alzheimer's and Parkinson's disease biomarkers, epilepsy seizures,
+ADHD symptoms, dopamine and serotonin measurements, cognitive impairment, sleep studies,
+PTSD, and migraine treatment</strong>.</p>
+<p>The package contains datasets related to biomedical voice features from Parkinson's patients,
+longitudinal MRI data from demented and nondemented adults, plasma protein biomarkers for
+Alzheimer's research, speech signal features for Parkinson's classification, hippocampal
+lesion measurements, gray and white matter patterns from the ENIGMA consortium, brain cell
+marker genes for humans and mice, and much more from curated R packages on CRAN.</p>
+<h3 id="philosophy">Philosophy</h3>
+<p>The author's vision is to create <strong>specialized dataset packages</strong> focused on specific themes and topics. Instead of searching through multiple generic data packages to find relevant datasets, users can go directly to a thematic package where all datasets are carefully curated around a particular subject.</p>
+<p>In the case of <code>neurodatasets</code>, every dataset is <strong>exclusively focused on neuroscience 
+and brain-related research</strong>, making it the go-to resource for researchers, data scientists, 
+statisticians, neurologists, and students working in the fields of neurology, psychiatry, 
+cognitive science, bioinformatics, and machine learning.</p>
+<h3 id="cross-platform-ecosystem">Cross-Platform Ecosystem</h3>
+<p><code>neurodatasets</code> has a sibling package in the R ecosystem called <strong><a href="https://lightbluetitan.github.io/neurodatasets/" target="_blank" rel="noopener">NeuroDataSets</a></strong>, maintaining consistency across programming languages and ensuring that users can work with the same high-quality datasets whether they prefer Python or R.</p>
+<p>This cross-platform approach reflects our commitment to making specialized datasets accessible to the widest possible audience, regardless of their preferred data analysis environment.</p>
+<h2 id="getting-started">Getting Started</h2>
+<h3 id="installation">Installation</h3>
+<h4 id="from-pypi-recommended">From PyPI (Recommended)</h4>
+<p>The easiest way to install <code>neurodatasets</code> is directly from PyPI:</p>
+<pre><code class="language-bash">pip install neurodatasets
+</code></pre>
+<h4 id="from-github-latest-development-version">From GitHub (Latest Development Version)</h4>
+<p>To get the latest development version with the newest features and bug fixes:</p>
+<pre><code class="language-bash">pip install git+https://github.com/lightbluetitan/neurodatasets-py
+</code></pre>
+<h3 id="quick-start-tutorial">Quick Start Tutorial</h3>
+<h4 id="1-import-the-package">1. Import the Package</h4>
+<pre><code class="language-python">import neurodatasets as nd
+</code></pre>
+<h4 id="2-list-available-datasets">2. List Available Datasets</h4>
+<p>See all datasets included in the package:</p>
+<pre><code class="language-python"># Get list of all datasets
+datasets = nd.list_datasets()
+print(datasets)
+</code></pre>
+<h4 id="3-load-a-dataset">3. Load a Dataset</h4>
+<p>Load any dataset as a pandas DataFrame:</p>
+<pre><code class="language-python"># Load cocaine_dopamine
+df = nd.load_dataset('cocaine_dopamine')
+
+# Display first rows
+print(df.head())
+
+# Check dataset dimensions
+print(f&quot;Shape: {df.shape}&quot;)
+</code></pre>
+<h4 id="4-describe-a-dataset">4. Describe a dataset</h4>
+<pre><code class="language-python">
+# Describe a dataset
+print(nd.describe(&quot;chimp_brains&quot;))
+
+</code></pre>
+<h3 id="basic-concepts">Basic Concepts</h3>
+<h4 id="dataset-naming-convention">Dataset Naming Convention</h4>
+<p>All dataset names in <code>neurodatasets</code> follow a consistent naming pattern:</p>
+<ul>
+<li>Lowercase with underscores: <code>chimp_brains</code></li>
+<li>Descriptive names that reflect content</li>
+</ul>
+<h4 id="some-datasets-available-at-neurodatasets">Some Datasets available at <code>neurodatasets</code></h4>
+<p>Every dataset is <strong>exclusively focused on neuroscience and brain-related topics for 
+data analysis, statistical modeling, and machine learning</strong>:</p>
+<ul>
+<li><strong>gray_matter_patterns</strong>: Expected patterns of gray matter derived from large-scale meta-analyses by the ENIGMA consortium.</li>
+<li><strong>white_matter_patterns</strong>: Expected patterns of white matter derived from large-scale meta-analyses by the ENIGMA consortium.</li>
+<li><strong>encephalitis_herpes</strong>: Cases of herpes encephalitis in children observed in Bavaria and Lower Saxony between 1980 and 1993.</li>
+<li><strong>sleep_study_college</strong>: Sleep patterns and academic performance data for college students.</li>
+<li><strong>alzheimer_smoking</strong>: Smoking history and disease classification from a case-control study on Alzheimer's disease.</li>
+<li><strong>brain_size_iq</strong>: Brain size, IQ scores and gender data from psychology students for intelligence research.</li>
+<li><strong>mammal_brains</strong>: Brain weight, body weight, gestation length and litter size across 96 mammal species.</li>
+<li><strong>chimp_brains</strong>: Brodmann's area 44 asymmetry measurements in chimpanzees by sex.</li>
+</ul>
+<blockquote>
+<p><strong>Disclaimer:</strong> The datasets included in <code>neurodatasets</code> are provided strictly for 
+educational, research, and informational purposes. For clinical or medical 
+decision-making, always consult qualified healthcare professionals.</p>
+</blockquote>
+<h4 id="data-licenses">Data Licenses</h4>
+<p>All datasets are sourced from the R package ecosystem (CRAN) and maintain their 
+original open-source licenses:</p>
+<ul>
+<li>Most datasets use <strong>GPL-2</strong> or <strong>GPL (&gt;= 2)</strong></li>
+<li>Some use <strong>MIT License</strong> or <strong>GPL-3</strong></li>
+<li>The <code>neurodatasets</code> package itself is licensed under <strong>GPL-3.0</strong></li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": [], "search": "assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  </body>
+</html>
