@@ -1,0 +1,72 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "neurodatasets"
+version = "0.1.0"
+description = "A curated collection of neuroscience and brain-related datasets for data analysis, statistical modeling, and machine learning research. Includes biomedical voice recordings, MRI brain imaging, Alzheimer's and Parkinson's disease biomarkers, epilepsy seizures, ADHD symptoms, dopamine and serotonin measurements, cognitive impairment, brain size across species, sleep studies, PTSD, migraine treatment, and more from curated R packages on CRAN."
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [
+    { name = "Renzo Caceres Rossi", email = "arenzocaceresrossi@gmail.com" }
+]
+maintainers = [
+    { name = "Renzo Caceres Rossi", email = "arenzocaceresrossi@gmail.com" }
+]
+requires-python = ">=3.8"
+keywords = [
+    "neuroscience",
+    "brain",
+    "datasets",
+    "neuroimaging",
+    "MRI",
+    "Alzheimer",
+    "Parkinson",
+    "epilepsy",
+    "ADHD",
+    "dopamine",
+    "serotonin",
+    "cognitive impairment",
+    "sleep",
+    "biomarkers",
+    "brain size",
+    "gray matter",
+    "white matter",
+    "schizophrenia",
+    "migraine",
+    "PTSD",
+    "depression",
+    "CBT",
+    "dementia",
+    "machine learning",
+    "data science",
+    "statistics",
+    "research",
+    "neurology",
+    "psychiatry"
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Education",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: Scientific/Engineering :: Medical Science Apps.",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "License :: OSI Approved :: GNU General Public License v3 (GPLv3)",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3 :: Only",
+    "Operating System :: OS Independent",
+    "Natural Language :: English"
+]
+dependencies = [
+    "pandas>=1.5"
+]

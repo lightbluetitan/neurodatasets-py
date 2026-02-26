@@ -1,0 +1,17 @@
+site_name: neurodatasets
+site_description: A curated collection of neuroscience and brain-related datasets for data analysis, statistical modeling, and machine learning research in Python.
+site_author: Renzo Caceres Rossi
+
+theme:
+  name: material
+  language: en
+  logo: assets/logo.png
+  favicon: assets/logo.png
+  palette:
+    scheme: default
+    primary: teal
+    accent: pink
+
+nav:
+  - Home: index.md
+  - Examples: examples.md

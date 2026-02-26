@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+  - family-names: Caceres Rossi
+    given-names: Renzo
+    email: arenzocaceresrossi@gmail.com
+title: "neurodatasets"
+version: 0.1.0
+date-released: 2026-02-25
+abstract: "A curated collection of neuroscience and brain-related datasets for data analysis, statistical modeling, and machine learning research. Includes biomedical voice recordings, MRI brain imaging, Alzheimer's and Parkinson's disease biomarkers, epilepsy seizures, ADHD symptoms, dopamine and serotonin measurements, cognitive impairment, brain size across species, sleep studies, PTSD, migraine treatment, and more from curated R packages on CRAN."
+keywords:
+  - neuroscience
+  - brain
+  - datasets
+  - neuroimaging
+  - MRI
+  - Alzheimer
+  - Parkinson
+  - epilepsy
+  - ADHD
+  - dopamine
+  - serotonin
+  - cognitive impairment
+  - sleep
+  - biomarkers
+  - schizophrenia
+  - migraine
+  - PTSD
+  - depression
+  - dementia
+  - machine learning
+  - data science
+  - statistics
+  - research
+  - neurology
+  - psychiatry
+license: GPL-3.0
+repository-code: "https://github.com/lightbluetitan/neurodatasets-py"
+type: software

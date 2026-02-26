@@ -1,0 +1,539 @@
+smoking,disease,gender
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+None,Alzheimer,Female
+<10,Alzheimer,Female
+<10,Alzheimer,Female
+<10,Alzheimer,Female
+<10,Alzheimer,Female
+<10,Alzheimer,Female
+<10,Alzheimer,Female
+<10,Alzheimer,Female
+10-20,Alzheimer,Female
+10-20,Alzheimer,Female
+10-20,Alzheimer,Female
+10-20,Alzheimer,Female
+10-20,Alzheimer,Female
+10-20,Alzheimer,Female
+10-20,Alzheimer,Female
+10-20,Alzheimer,Female
+10-20,Alzheimer,Female
+10-20,Alzheimer,Female
+10-20,Alzheimer,Female
+10-20,Alzheimer,Female
+10-20,Alzheimer,Female
+10-20,Alzheimer,Female
+10-20,Alzheimer,Female
+>20,Alzheimer,Female
+>20,Alzheimer,Female
+>20,Alzheimer,Female
+>20,Alzheimer,Female
+>20,Alzheimer,Female
+>20,Alzheimer,Female
+>20,Alzheimer,Female
+>20,Alzheimer,Female
+>20,Alzheimer,Female
+>20,Alzheimer,Female
+>20,Alzheimer,Female
+>20,Alzheimer,Female
+>20,Alzheimer,Female
+>20,Alzheimer,Female
+>20,Alzheimer,Female
+>20,Alzheimer,Female
+>20,Alzheimer,Female
+>20,Alzheimer,Female
+>20,Alzheimer,Female
+>20,Alzheimer,Female
+>20,Alzheimer,Female
+None,Other dementias,Female
+None,Other dementias,Female
+None,Other dementias,Female
+None,Other dementias,Female
+None,Other dementias,Female
+None,Other dementias,Female
+None,Other dementias,Female
+None,Other dementias,Female
+None,Other dementias,Female
+None,Other dementias,Female
+None,Other dementias,Female
+None,Other dementias,Female
+None,Other dementias,Female
+None,Other dementias,Female
+None,Other dementias,Female
+None,Other dementias,Female
+None,Other dementias,Female
+None,Other dementias,Female
+None,Other dementias,Female
+None,Other dementias,Female
+None,Other dementias,Female
+None,Other dementias,Female
+None,Other dementias,Female
+None,Other dementias,Female
+None,Other dementias,Female
+None,Other dementias,Female
+None,Other dementias,Female
+None,Other dementias,Female
+None,Other dementias,Female
+None,Other dementias,Female
+None,Other dementias,Female
+None,Other dementias,Female
+None,Other dementias,Female
+None,Other dementias,Female
+None,Other dementias,Female
+None,Other dementias,Female
+None,Other dementias,Female
+None,Other dementias,Female
+None,Other dementias,Female
+None,Other dementias,Female
+None,Other dementias,Female
+None,Other dementias,Female
+None,Other dementias,Female
+None,Other dementias,Female
+None,Other dementias,Female
+None,Other dementias,Female
+None,Other dementias,Female
+None,Other dementias,Female
+None,Other dementias,Female
+None,Other dementias,Female
+None,Other dementias,Female
+None,Other dementias,Female
+None,Other dementias,Female
+None,Other dementias,Female
+None,Other dementias,Female
+<10,Other dementias,Female
+<10,Other dementias,Female
+<10,Other dementias,Female
+<10,Other dementias,Female
+<10,Other dementias,Female
+<10,Other dementias,Female
+<10,Other dementias,Female
+10-20,Other dementias,Female
+10-20,Other dementias,Female
+10-20,Other dementias,Female
+10-20,Other dementias,Female
+10-20,Other dementias,Female
+10-20,Other dementias,Female
+10-20,Other dementias,Female
+10-20,Other dementias,Female
+10-20,Other dementias,Female
+10-20,Other dementias,Female
+10-20,Other dementias,Female
+10-20,Other dementias,Female
+10-20,Other dementias,Female
+10-20,Other dementias,Female
+10-20,Other dementias,Female
+10-20,Other dementias,Female
+>20,Other dementias,Female
+>20,Other dementias,Female
+>20,Other dementias,Female
+>20,Other dementias,Female
+>20,Other dementias,Female
+>20,Other dementias,Female
+>20,Other dementias,Female
+>20,Other dementias,Female
+>20,Other dementias,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+None,Other diagnoses,Female
+<10,Other diagnoses,Female
+<10,Other diagnoses,Female
+<10,Other diagnoses,Female
+10-20,Other diagnoses,Female
+10-20,Other diagnoses,Female
+10-20,Other diagnoses,Female
+10-20,Other diagnoses,Female
+10-20,Other diagnoses,Female
+10-20,Other diagnoses,Female
+10-20,Other diagnoses,Female
+10-20,Other diagnoses,Female
+10-20,Other diagnoses,Female
+10-20,Other diagnoses,Female
+10-20,Other diagnoses,Female
+10-20,Other diagnoses,Female
+10-20,Other diagnoses,Female
+10-20,Other diagnoses,Female
+10-20,Other diagnoses,Female
+10-20,Other diagnoses,Female
+10-20,Other diagnoses,Female
+10-20,Other diagnoses,Female
+10-20,Other diagnoses,Female
+10-20,Other diagnoses,Female
+10-20,Other diagnoses,Female
+10-20,Other diagnoses,Female
+10-20,Other diagnoses,Female
+10-20,Other diagnoses,Female
+10-20,Other diagnoses,Female
+>20,Other diagnoses,Female
+>20,Other diagnoses,Female
+>20,Other diagnoses,Female
+>20,Other diagnoses,Female
+>20,Other diagnoses,Female
+>20,Other diagnoses,Female
+>20,Other diagnoses,Female
+>20,Other diagnoses,Female
+>20,Other diagnoses,Female
+None,Alzheimer,Male
+None,Alzheimer,Male
+None,Alzheimer,Male
+None,Alzheimer,Male
+None,Alzheimer,Male
+None,Alzheimer,Male
+None,Alzheimer,Male
+None,Alzheimer,Male
+None,Alzheimer,Male
+None,Alzheimer,Male
+None,Alzheimer,Male
+None,Alzheimer,Male
+None,Alzheimer,Male
+None,Alzheimer,Male
+None,Alzheimer,Male
+None,Alzheimer,Male
+None,Alzheimer,Male
+None,Alzheimer,Male
+None,Alzheimer,Male
+None,Alzheimer,Male
+None,Alzheimer,Male
+None,Alzheimer,Male
+None,Alzheimer,Male
+None,Alzheimer,Male
+None,Alzheimer,Male
+None,Alzheimer,Male
+None,Alzheimer,Male
+None,Alzheimer,Male
+None,Alzheimer,Male
+None,Alzheimer,Male
+None,Alzheimer,Male
+None,Alzheimer,Male
+None,Alzheimer,Male
+None,Alzheimer,Male
+None,Alzheimer,Male
+<10,Alzheimer,Male
+<10,Alzheimer,Male
+<10,Alzheimer,Male
+<10,Alzheimer,Male
+<10,Alzheimer,Male
+<10,Alzheimer,Male
+<10,Alzheimer,Male
+<10,Alzheimer,Male
+10-20,Alzheimer,Male
+10-20,Alzheimer,Male
+10-20,Alzheimer,Male
+10-20,Alzheimer,Male
+10-20,Alzheimer,Male
+10-20,Alzheimer,Male
+10-20,Alzheimer,Male
+10-20,Alzheimer,Male
+10-20,Alzheimer,Male
+10-20,Alzheimer,Male
+10-20,Alzheimer,Male
+10-20,Alzheimer,Male
+10-20,Alzheimer,Male
+10-20,Alzheimer,Male
+10-20,Alzheimer,Male
+>20,Alzheimer,Male
+>20,Alzheimer,Male
+>20,Alzheimer,Male
+>20,Alzheimer,Male
+>20,Alzheimer,Male
+>20,Alzheimer,Male
+None,Other dementias,Male
+None,Other dementias,Male
+None,Other dementias,Male
+None,Other dementias,Male
+None,Other dementias,Male
+None,Other dementias,Male
+None,Other dementias,Male
+None,Other dementias,Male
+None,Other dementias,Male
+None,Other dementias,Male
+None,Other dementias,Male
+None,Other dementias,Male
+None,Other dementias,Male
+None,Other dementias,Male
+None,Other dementias,Male
+None,Other dementias,Male
+None,Other dementias,Male
+None,Other dementias,Male
+None,Other dementias,Male
+None,Other dementias,Male
+None,Other dementias,Male
+None,Other dementias,Male
+None,Other dementias,Male
+None,Other dementias,Male
+<10,Other dementias,Male
+10-20,Other dementias,Male
+10-20,Other dementias,Male
+10-20,Other dementias,Male
+10-20,Other dementias,Male
+10-20,Other dementias,Male
+10-20,Other dementias,Male
+10-20,Other dementias,Male
+10-20,Other dementias,Male
+10-20,Other dementias,Male
+10-20,Other dementias,Male
+10-20,Other dementias,Male
+10-20,Other dementias,Male
+10-20,Other dementias,Male
+10-20,Other dementias,Male
+10-20,Other dementias,Male
+10-20,Other dementias,Male
+10-20,Other dementias,Male
+>20,Other dementias,Male
+>20,Other dementias,Male
+>20,Other dementias,Male
+>20,Other dementias,Male
+>20,Other dementias,Male
+>20,Other dementias,Male
+>20,Other dementias,Male
+>20,Other dementias,Male
+>20,Other dementias,Male
+>20,Other dementias,Male
+>20,Other dementias,Male
+>20,Other dementias,Male
+>20,Other dementias,Male
+>20,Other dementias,Male
+>20,Other dementias,Male
+>20,Other dementias,Male
+>20,Other dementias,Male
+>20,Other dementias,Male
+>20,Other dementias,Male
+>20,Other dementias,Male
+>20,Other dementias,Male
+>20,Other dementias,Male
+>20,Other dementias,Male
+>20,Other dementias,Male
+>20,Other dementias,Male
+>20,Other dementias,Male
+>20,Other dementias,Male
+>20,Other dementias,Male
+>20,Other dementias,Male
+>20,Other dementias,Male
+>20,Other dementias,Male
+>20,Other dementias,Male
+>20,Other dementias,Male
+>20,Other dementias,Male
+>20,Other dementias,Male
+None,Other diagnoses,Male
+None,Other diagnoses,Male
+None,Other diagnoses,Male
+None,Other diagnoses,Male
+None,Other diagnoses,Male
+None,Other diagnoses,Male
+None,Other diagnoses,Male
+None,Other diagnoses,Male
+None,Other diagnoses,Male
+None,Other diagnoses,Male
+None,Other diagnoses,Male
+None,Other diagnoses,Male
+None,Other diagnoses,Male
+None,Other diagnoses,Male
+None,Other diagnoses,Male
+None,Other diagnoses,Male
+None,Other diagnoses,Male
+None,Other diagnoses,Male
+None,Other diagnoses,Male
+None,Other diagnoses,Male
+None,Other diagnoses,Male
+None,Other diagnoses,Male
+None,Other diagnoses,Male
+None,Other diagnoses,Male
+<10,Other diagnoses,Male
+<10,Other diagnoses,Male
+10-20,Other diagnoses,Male
+10-20,Other diagnoses,Male
+10-20,Other diagnoses,Male
+10-20,Other diagnoses,Male
+10-20,Other diagnoses,Male
+10-20,Other diagnoses,Male
+10-20,Other diagnoses,Male
+10-20,Other diagnoses,Male
+10-20,Other diagnoses,Male
+10-20,Other diagnoses,Male
+10-20,Other diagnoses,Male
+10-20,Other diagnoses,Male
+10-20,Other diagnoses,Male
+10-20,Other diagnoses,Male
+10-20,Other diagnoses,Male
+10-20,Other diagnoses,Male
+10-20,Other diagnoses,Male
+10-20,Other diagnoses,Male
+10-20,Other diagnoses,Male
+10-20,Other diagnoses,Male
+10-20,Other diagnoses,Male
+10-20,Other diagnoses,Male
+>20,Other diagnoses,Male
+>20,Other diagnoses,Male
+>20,Other diagnoses,Male
+>20,Other diagnoses,Male
+>20,Other diagnoses,Male
+>20,Other diagnoses,Male
+>20,Other diagnoses,Male
+>20,Other diagnoses,Male
+>20,Other diagnoses,Male
+>20,Other diagnoses,Male
+>20,Other diagnoses,Male
